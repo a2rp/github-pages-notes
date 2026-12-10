@@ -1,6 +1,6 @@
 # Capstone: Build and Publish a Complete Site
 
-## Goal
+## Learning goals
 
 Create a small accessible static site, check it in a workflow, and publish it to GitHub Pages from a trusted branch. This capstone combines site structure, project paths, artifacts, workflow permissions, and deployment verification.
 
@@ -133,7 +133,7 @@ The site uses relative links so its pages and stylesheet can work under a projec
 4. Why use relative links in the sample?
 5. What should you test after a successful deployment?
 
-## Final challenge
+## Challenge
 
 Extend the site with a custom 404 page and a responsive navigation layout. Add a basic link or HTML check to the build job. Deploy from a protected main branch, verify the Pages URL, and document how to revert a broken site.
 
